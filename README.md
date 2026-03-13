@@ -28,19 +28,19 @@ jupyter notebook
 
 Python_mini_project_PSE-2.ipynb
 
-5. Run the cells from top to bottom.
+5. The data files are not included in this repository due to size constraints.
+You can download the datasets from the following link:
+https://drive.google.com/drive/folders/1qhHh0kaMZjyAmqeU6YuNx6Ml-SdTAdbi?usp=share_link
+After downloading, place the files inside the data/ folder before running the notebook.
+
+6. Run the cells from top to bottom.
 
 # Data Sources
 
 Coffee production data:
 FAOSTAT – Food and Agriculture Organization.
 
-Temperature data:
+Temperature and precip data:
 Berkeley Earth Climate Dataset.
-# Mini-project
-# Mini-project
-# Mini-project
-# Mini-project
-# Mini-project
-# Mini-project
-# Mini-project
+
+
